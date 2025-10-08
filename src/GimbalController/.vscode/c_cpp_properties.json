@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "Arduino",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${userHome}/.arduino15/packages/arduino/hardware/avr/1.8.5/**",
+                "${userHome}/.arduino15/packages/arduino/tools/**",
+                "${userHome}/Arduino/libraries/**",
+                "${userHome}/Documents/Arduino/libraries/**"
+            ],
+            "forcedInclude": [
+                "${userHome}/.arduino15/packages/arduino/hardware/avr/1.8.5/cores/arduino/Arduino.h"
+            ],
+            "defines": [
+                "ARDUINO=10813",
+                "ARDUINO_AVR_MEGA2560",
+                "F_CPU=16000000L",
+                "ARDUINO_ARCH_AVR"
+            ],
+            "intelliSenseMode": "gcc-x64",
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++14",
+            "compilerPath": "${userHome}/.arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7/bin/avr-g++"
+        }
+    ],
+    "version": 4
+}

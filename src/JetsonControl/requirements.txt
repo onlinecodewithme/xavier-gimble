@@ -1,0 +1,7 @@
+# Python dependencies for Gimbal Control on Jetson Orin NX
+pyserial>=3.5
+numpy>=1.19.0
+opencv-python>=4.5.0
+
+# For object tracking example
+opencv-contrib-python>=4.5.0  # Contains additional OpenCV modules
